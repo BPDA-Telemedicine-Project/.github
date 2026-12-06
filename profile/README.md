@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="https://raw.githubusercontent.com/BPDA-Telemedicine-Project/.github/main/assets/readme-banner.svg" alt="BPDA - Health Education Training and Technology Limited" width="100%" />
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/BPDA-Telemedicine-Project/.github/main/assets/bpda-logo.jpg" alt="BPDA logo" width="120" height="120" />
 </p>
 
