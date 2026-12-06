@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/readme-banner.svg" alt="BPDA - Health Education Training and Technology Limited" width="100%" />
+</p>
+
 # BPDA-Telemedicine-Project / .github
 
 Public profile of **BPDA Health Education Training and Technology Limited** and the
